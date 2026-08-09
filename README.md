@@ -1,9 +1,3 @@
-<p align="center">
-  <a href="https://gnafiy.github.io/academic-research/">
-    <img src="https://gnafiy.github.io/static/images/author.webp" alt="Haoyu Li" width="128" height="128" style="border-radius: 50%;">
-  </a>
-</p>
-
 <h1 align="center">Haoyu Li · 李浩宇</h1>
 
 <p align="center">
