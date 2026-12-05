@@ -16,6 +16,6 @@
     <img src="https://img.shields.io/badge/Google%20Scholar-ox4ykuk-green?style=flat&logo=googlescholar&logoColor=white" alt="Google Scholar">
   </a>
   <a href="mailto:haoyu.li.cs@sjtu.edu.cn">
-    <img src="https://img.shields.io/badge/email-haoyu.li.cs%40sjtu.edu.cn-red?style=flat&logo=gmail&logoColor=white" alt="Email">
+    <img src="https://img.shields.io/badge/email-haoyu.li.cs%40smail.nju.edu.cn-red?style=flat&logo=gmail&logoColor=white" alt="Email">
   </a>
 </p>
