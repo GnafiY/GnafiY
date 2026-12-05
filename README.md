@@ -5,7 +5,8 @@
 </p>
 
 <p align="center">
-  Ph.D. Candidate @ NJU · TSE · Multi-talker ASR · Speech LLMs
+  Ph.D. Student @ NJU · TSE · Multi-talker ASR · Speech LLMs
+  Bachelor @ BJTU → Master @ SJTU → Ph.D. @ NJU
 </p>
 
 <p align="center">
